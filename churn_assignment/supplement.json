@@ -1,0 +1,838 @@
+{
+  "audit": {
+    "rows": 2666,
+    "columns": 20,
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "negative_numeric_values": 0,
+    "churn_unique_values": [
+      "False",
+      "True"
+    ],
+    "churn_counts": {
+      "False": 2278,
+      "True": 388
+    },
+    "churn_rate": 0.145536384096024,
+    "state_count": 51,
+    "area_code_values": [
+      408,
+      415,
+      510
+    ],
+    "zero_usage": {
+      "Total day minutes": 2,
+      "Total eve minutes": 1,
+      "Total night minutes": 0,
+      "Total intl minutes": 15
+    },
+    "vmail_plan_yes_zero_messages": 0,
+    "vmail_plan_no_positive_messages": 0,
+    "charge_checks": {
+      "Total day charge": {
+        "rate": 0.17,
+        "max_abs_residual": 0.005000000000002558,
+        "corr_with_minutes": 0.9999999517969833
+      },
+      "Total eve charge": {
+        "rate": 0.085,
+        "max_abs_residual": 0.005000000000000782,
+        "corr_with_minutes": 0.9999997811579284
+      },
+      "Total night charge": {
+        "rate": 0.045,
+        "max_abs_residual": 0.005000000000000782,
+        "corr_with_minutes": 0.9999992251810571
+      },
+      "Total intl charge": {
+        "rate": 0.27,
+        "max_abs_residual": 0.0050000000000000044,
+        "corr_with_minutes": 0.9999926544112409
+      }
+    }
+  },
+  "eda_tables": {
+    "international_plan": {
+      "No": {
+        "n": 2396,
+        "churners": 270,
+        "rate": 0.1127,
+        "ci_low": 0.1006,
+        "ci_high": 0.126
+      },
+      "Yes": {
+        "n": 270,
+        "churners": 118,
+        "rate": 0.437,
+        "ci_low": 0.3792,
+        "ci_high": 0.4967
+      }
+    },
+    "voice_mail_plan": {
+      "No": {
+        "n": 1933,
+        "churners": 323,
+        "rate": 0.1671,
+        "ci_low": 0.1511,
+        "ci_high": 0.1844
+      },
+      "Yes": {
+        "n": 733,
+        "churners": 65,
+        "rate": 0.0887,
+        "ci_low": 0.0702,
+        "ci_high": 0.1115
+      }
+    },
+    "area_code": {
+      "408": {
+        "n": 669,
+        "churners": 94,
+        "rate": 0.1405,
+        "ci_low": 0.1162,
+        "ci_high": 0.1689
+      },
+      "415": {
+        "n": 1318,
+        "churners": 195,
+        "rate": 0.148,
+        "ci_low": 0.1298,
+        "ci_high": 0.1681
+      },
+      "510": {
+        "n": 679,
+        "churners": 99,
+        "rate": 0.1458,
+        "ci_low": 0.1213,
+        "ci_high": 0.1743
+      }
+    },
+    "service_calls": {
+      "0": {
+        "n": 555,
+        "churners": 79,
+        "rate": 0.1423,
+        "ci_low": 0.1157,
+        "ci_high": 0.1739
+      },
+      "1": {
+        "n": 945,
+        "churners": 99,
+        "rate": 0.1048,
+        "ci_low": 0.0868,
+        "ci_high": 0.1259
+      },
+      "2": {
+        "n": 608,
+        "churners": 62,
+        "rate": 0.102,
+        "ci_low": 0.0804,
+        "ci_high": 0.1286
+      },
+      "3": {
+        "n": 348,
+        "churners": 37,
+        "rate": 0.1063,
+        "ci_low": 0.0781,
+        "ci_high": 0.1431
+      },
+      "4": {
+        "n": 133,
+        "churners": 64,
+        "rate": 0.4812,
+        "ci_low": 0.398,
+        "ci_high": 0.5654
+      },
+      "5": {
+        "n": 49,
+        "churners": 29,
+        "rate": 0.5918,
+        "ci_low": 0.4525,
+        "ci_high": 0.7178
+      },
+      "6": {
+        "n": 17,
+        "churners": 10,
+        "rate": 0.5882,
+        "ci_low": 0.3601,
+        "ci_high": 0.7839
+      },
+      "7": {
+        "n": 8,
+        "churners": 5,
+        "rate": 0.625,
+        "ci_low": 0.3057,
+        "ci_high": 0.8632
+      },
+      "8": {
+        "n": 1,
+        "churners": 1,
+        "rate": 1.0,
+        "ci_low": 0.2065,
+        "ci_high": 1.0
+      },
+      "9": {
+        "n": 2,
+        "churners": 2,
+        "rate": 1.0,
+        "ci_low": 0.3424,
+        "ci_high": 1.0
+      }
+    },
+    "states_high": {
+      "TX": {
+        "n": 55,
+        "churners": 16,
+        "rate": 0.2909,
+        "ci_low": 0.1877,
+        "ci_high": 0.4214
+      },
+      "NJ": {
+        "n": 50,
+        "churners": 14,
+        "rate": 0.28,
+        "ci_low": 0.1747,
+        "ci_high": 0.4167
+      },
+      "AR": {
+        "n": 47,
+        "churners": 11,
+        "rate": 0.234,
+        "ci_low": 0.136,
+        "ci_high": 0.3722
+      },
+      "MD": {
+        "n": 60,
+        "churners": 14,
+        "rate": 0.2333,
+        "ci_low": 0.1444,
+        "ci_high": 0.3544
+      },
+      "MS": {
+        "n": 48,
+        "churners": 11,
+        "rate": 0.2292,
+        "ci_low": 0.1331,
+        "ci_high": 0.3654
+      },
+      "SC": {
+        "n": 49,
+        "churners": 11,
+        "rate": 0.2245,
+        "ci_low": 0.1302,
+        "ci_high": 0.3588
+      },
+      "ME": {
+        "n": 49,
+        "churners": 11,
+        "rate": 0.2245,
+        "ci_low": 0.1302,
+        "ci_high": 0.3588
+      },
+      "MI": {
+        "n": 58,
+        "churners": 13,
+        "rate": 0.2241,
+        "ci_low": 0.1359,
+        "ci_high": 0.3466
+      }
+    },
+    "states_low": {
+      "HI": {
+        "n": 44,
+        "churners": 2,
+        "rate": 0.0455,
+        "ci_low": 0.0126,
+        "ci_high": 0.1514
+      },
+      "VA": {
+        "n": 67,
+        "churners": 4,
+        "rate": 0.0597,
+        "ci_low": 0.0235,
+        "ci_high": 0.1437
+      },
+      "RI": {
+        "n": 48,
+        "churners": 3,
+        "rate": 0.0625,
+        "ci_low": 0.0215,
+        "ci_high": 0.1684
+      },
+      "WI": {
+        "n": 61,
+        "churners": 4,
+        "rate": 0.0656,
+        "ci_low": 0.0258,
+        "ci_high": 0.1568
+      },
+      "AZ": {
+        "n": 45,
+        "churners": 3,
+        "rate": 0.0667,
+        "ci_low": 0.0229,
+        "ci_high": 0.1786
+      },
+      "AK": {
+        "n": 43,
+        "churners": 3,
+        "rate": 0.0698,
+        "ci_low": 0.024,
+        "ci_high": 0.1861
+      },
+      "IA": {
+        "n": 38,
+        "churners": 3,
+        "rate": 0.0789,
+        "ci_low": 0.0272,
+        "ci_high": 0.208
+      },
+      "WV": {
+        "n": 88,
+        "churners": 7,
+        "rate": 0.0795,
+        "ci_low": 0.0391,
+        "ci_high": 0.1552
+      }
+    },
+    "states_n_lt_20": 0
+  },
+  "feature_comparison": {
+    "Random Forest | charges dropped, area code categorical (chosen)": {
+      "mean_pr_auc": 0.8474566686485886,
+      "std_pr_auc": 0.05614360757498599,
+      "folds": [
+        0.8896696483743263,
+        0.8211627036119795,
+        0.8459930463830738,
+        0.9214096158433279,
+        0.759048329030235
+      ]
+    },
+    "Logistic Regression | charges dropped, area code categorical (chosen)": {
+      "mean_pr_auc": 0.5005728698351819,
+      "std_pr_auc": 0.07688019367664173,
+      "folds": [
+        0.5457561681867071,
+        0.43763829848225066,
+        0.42951766271005704,
+        0.6302943150532185,
+        0.45965790474367657
+      ]
+    },
+    "Random Forest | charges retained, area code categorical": {
+      "mean_pr_auc": 0.8650677388180975,
+      "std_pr_auc": 0.05191552361230622,
+      "folds": [
+        0.8959609935980724,
+        0.8463091665274802,
+        0.8718400576471135,
+        0.9328969305378276,
+        0.7783315457799942
+      ]
+    },
+    "Logistic Regression | charges retained, area code categorical": {
+      "mean_pr_auc": 0.5008025255006594,
+      "std_pr_auc": 0.07587314163569792,
+      "folds": [
+        0.5446577694887367,
+        0.44068060885767724,
+        0.42915079805074124,
+        0.6291624016084814,
+        0.46036104949766044
+      ]
+    },
+    "Random Forest | charges dropped, area code numeric": {
+      "mean_pr_auc": 0.8423093561698577,
+      "std_pr_auc": 0.05454097358430281,
+      "folds": [
+        0.8694850161591551,
+        0.8185600498294114,
+        0.8474616565909806,
+        0.9202018400715255,
+        0.7558382181982157
+      ]
+    },
+    "Logistic Regression | charges dropped, area code numeric": {
+      "mean_pr_auc": 0.5033873329160303,
+      "std_pr_auc": 0.07853244774765271,
+      "folds": [
+        0.5486962107359382,
+        0.4397340300684937,
+        0.4326322211939011,
+        0.6366964383044532,
+        0.45917776427736534
+      ]
+    }
+  },
+  "cv_evidence": {
+    "rf_top_configs": [
+      {
+        "rank_test_score": 1,
+        "mean_test_score": 0.8475,
+        "std_test_score": 0.0561,
+        "param_clf__n_estimators": 300,
+        "param_clf__max_depth": null,
+        "param_clf__min_samples_leaf": 1,
+        "class_weight": "None"
+      },
+      {
+        "rank_test_score": 2,
+        "mean_test_score": 0.8456,
+        "std_test_score": 0.0585,
+        "param_clf__n_estimators": 300,
+        "param_clf__max_depth": null,
+        "param_clf__min_samples_leaf": 1,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "rank_test_score": 3,
+        "mean_test_score": 0.8342,
+        "std_test_score": 0.0553,
+        "param_clf__n_estimators": 300,
+        "param_clf__max_depth": null,
+        "param_clf__min_samples_leaf": 3,
+        "class_weight": "None"
+      },
+      {
+        "rank_test_score": 4,
+        "mean_test_score": 0.831,
+        "std_test_score": 0.0622,
+        "param_clf__n_estimators": 300,
+        "param_clf__max_depth": null,
+        "param_clf__min_samples_leaf": 1,
+        "class_weight": "balanced"
+      },
+      {
+        "rank_test_score": 5,
+        "mean_test_score": 0.8288,
+        "std_test_score": 0.0604,
+        "param_clf__n_estimators": 300,
+        "param_clf__max_depth": 10,
+        "param_clf__min_samples_leaf": 1,
+        "class_weight": "None"
+      },
+      {
+        "rank_test_score": 6,
+        "mean_test_score": 0.8148,
+        "std_test_score": 0.0643,
+        "param_clf__n_estimators": 300,
+        "param_clf__max_depth": 10,
+        "param_clf__min_samples_leaf": 3,
+        "class_weight": "None"
+      },
+      {
+        "rank_test_score": 7,
+        "mean_test_score": 0.8145,
+        "std_test_score": 0.0684,
+        "param_clf__n_estimators": 300,
+        "param_clf__max_depth": null,
+        "param_clf__min_samples_leaf": 3,
+        "class_weight": "balanced"
+      },
+      {
+        "rank_test_score": 8,
+        "mean_test_score": 0.8134,
+        "std_test_score": 0.0714,
+        "param_clf__n_estimators": 300,
+        "param_clf__max_depth": 10,
+        "param_clf__min_samples_leaf": 1,
+        "class_weight": "balanced_subsample"
+      }
+    ],
+    "rf_best_folds": {
+      "split0": 0.8896696483743263,
+      "split1": 0.8211627036119795,
+      "split2": 0.8459930463830738,
+      "split3": 0.9214096158433279,
+      "split4": 0.759048329030235
+    },
+    "rf_weight_scores": {
+      "None": 0.8474566686485886,
+      "balanced": 0.8310484242617843,
+      "balanced_subsample": 0.8456246362773975
+    },
+    "log_top_configs": [
+      {
+        "rank_test_score": 1,
+        "mean_test_score": 0.5006,
+        "std_test_score": 0.0769,
+        "param_clf__C": 0.1,
+        "class_weight": "None"
+      },
+      {
+        "rank_test_score": 2,
+        "mean_test_score": 0.4944,
+        "std_test_score": 0.0725,
+        "param_clf__C": 1.0,
+        "class_weight": "None"
+      },
+      {
+        "rank_test_score": 3,
+        "mean_test_score": 0.4885,
+        "std_test_score": 0.0772,
+        "param_clf__C": 0.1,
+        "class_weight": "balanced"
+      },
+      {
+        "rank_test_score": 4,
+        "mean_test_score": 0.4844,
+        "std_test_score": 0.07,
+        "param_clf__C": 10.0,
+        "class_weight": "None"
+      },
+      {
+        "rank_test_score": 5,
+        "mean_test_score": 0.4791,
+        "std_test_score": 0.0839,
+        "param_clf__C": 0.01,
+        "class_weight": "balanced"
+      },
+      {
+        "rank_test_score": 6,
+        "mean_test_score": 0.4742,
+        "std_test_score": 0.0679,
+        "param_clf__C": 1.0,
+        "class_weight": "balanced"
+      },
+      {
+        "rank_test_score": 7,
+        "mean_test_score": 0.47,
+        "std_test_score": 0.0869,
+        "param_clf__C": 0.01,
+        "class_weight": "None"
+      },
+      {
+        "rank_test_score": 8,
+        "mean_test_score": 0.4633,
+        "std_test_score": 0.07,
+        "param_clf__C": 10.0,
+        "class_weight": "balanced"
+      }
+    ],
+    "log_best_folds": {
+      "split0": 0.5457561681867071,
+      "split1": 0.43763829848225066,
+      "split2": 0.42951766271005704,
+      "split3": 0.6302943150532185,
+      "split4": 0.45965790474367657
+    },
+    "log_weight_scores": {
+      "None": 0.5005728698351819,
+      "balanced": 0.4885374773504781
+    }
+  },
+  "cv_vs_test": {
+    "Logistic Regression": {
+      "cv_pr_auc": 0.5005728698351819,
+      "oof_pr_auc": 0.4929530960547044,
+      "test_pr_auc": 0.3501946340151917,
+      "oof_roc_auc": 0.8250061966644241,
+      "test_roc_auc": 0.7453328834907782
+    },
+    "Random Forest": {
+      "cv_pr_auc": 0.8474566686485886,
+      "oof_pr_auc": 0.8479079593579121,
+      "test_pr_auc": 0.8055324404622566,
+      "oof_roc_auc": 0.91840940476612,
+      "test_roc_auc": 0.8811572199730094
+    }
+  },
+  "test_ci": {
+    "precision": {
+      "point": 0.6593406593406593,
+      "ci_low": 0.5630916262135922,
+      "ci_high": 0.7579232720355105
+    },
+    "recall": {
+      "point": 0.7692307692307693,
+      "ci_low": 0.6764602319801161,
+      "ci_high": 0.8611111111111112
+    },
+    "f1": {
+      "point": 0.7100591715976331,
+      "ci_low": 0.623504090377873,
+      "ci_high": 0.782157461268214
+    },
+    "roc_auc": {
+      "point": 0.8811572199730094,
+      "ci_low": 0.81788279476113,
+      "ci_high": 0.9328650524254029
+    },
+    "pr_auc": {
+      "point": 0.8055324404622566,
+      "ci_low": 0.723289068106496,
+      "ci_high": 0.8781963642755918
+    }
+  },
+  "threshold_sensitivity": [
+    {
+      "Operating point": "Cost-optimal (chosen on OOF)",
+      "Threshold": 0.286667,
+      "TP": 60,
+      "FP": 31,
+      "FN": 18,
+      "TN": 425,
+      "Precision": 0.659341,
+      "Recall": 0.769231,
+      "F1": 0.710059,
+      "Cost (units)": 121.0,
+      "Cost per customer": 0.226592
+    },
+    {
+      "Operating point": "0.35 sensitivity check",
+      "Threshold": 0.35,
+      "TP": 58,
+      "FP": 18,
+      "FN": 20,
+      "TN": 438,
+      "Precision": 0.763158,
+      "Recall": 0.74359,
+      "F1": 0.753247,
+      "Cost (units)": 118.0,
+      "Cost per customer": 0.220974
+    },
+    {
+      "Operating point": "OOF recall>=0.70 target",
+      "Threshold": 0.42,
+      "TP": 51,
+      "FP": 5,
+      "FN": 27,
+      "TN": 451,
+      "Precision": 0.910714,
+      "Recall": 0.653846,
+      "F1": 0.761194,
+      "Cost (units)": 140.0,
+      "Cost per customer": 0.262172
+    },
+    {
+      "Operating point": "Default",
+      "Threshold": 0.5,
+      "TP": 41,
+      "FP": 0,
+      "FN": 37,
+      "TN": 456,
+      "Precision": 1.0,
+      "Recall": 0.525641,
+      "F1": 0.689076,
+      "Cost (units)": 185.0,
+      "Cost per customer": 0.346442
+    }
+  ],
+  "calibration": [
+    {
+      "decile": "(-0.001, 0.0167]",
+      "n": 68,
+      "mean_predicted": 0.0115,
+      "observed_churn": 0.0294
+    },
+    {
+      "decile": "(0.0167, 0.0267]",
+      "n": 53,
+      "mean_predicted": 0.0229,
+      "observed_churn": 0.0566
+    },
+    {
+      "decile": "(0.0267, 0.0367]",
+      "n": 49,
+      "mean_predicted": 0.0335,
+      "observed_churn": 0.0408
+    },
+    {
+      "decile": "(0.0367, 0.0467]",
+      "n": 50,
+      "mean_predicted": 0.043,
+      "observed_churn": 0.02
+    },
+    {
+      "decile": "(0.0467, 0.06]",
+      "n": 52,
+      "mean_predicted": 0.055,
+      "observed_churn": 0.0192
+    },
+    {
+      "decile": "(0.06, 0.0767]",
+      "n": 49,
+      "mean_predicted": 0.0699,
+      "observed_churn": 0.0612
+    },
+    {
+      "decile": "(0.0767, 0.12]",
+      "n": 58,
+      "mean_predicted": 0.0975,
+      "observed_churn": 0.0517
+    },
+    {
+      "decile": "(0.12, 0.233]",
+      "n": 49,
+      "mean_predicted": 0.1743,
+      "observed_churn": 0.0408
+    },
+    {
+      "decile": "(0.233, 0.43]",
+      "n": 53,
+      "mean_predicted": 0.3349,
+      "observed_churn": 0.2264
+    },
+    {
+      "decile": "(0.43, 0.813]",
+      "n": 53,
+      "mean_predicted": 0.6236,
+      "observed_churn": 0.9245
+    }
+  ],
+  "interactions": {
+    "intl_plan_x_service_calls": [
+      {
+        "International plan": "No",
+        "service_calls_group": "0-3 calls",
+        "n": 2208,
+        "churners": 174,
+        "rate": 0.0788,
+        "ci_low": 0.0683,
+        "ci_high": 0.0908
+      },
+      {
+        "International plan": "No",
+        "service_calls_group": "4 or more calls",
+        "n": 188,
+        "churners": 96,
+        "rate": 0.5106,
+        "ci_low": 0.4397,
+        "ci_high": 0.5812
+      },
+      {
+        "International plan": "Yes",
+        "service_calls_group": "0-3 calls",
+        "n": 248,
+        "churners": 103,
+        "rate": 0.4153,
+        "ci_low": 0.3557,
+        "ci_high": 0.4775
+      },
+      {
+        "International plan": "Yes",
+        "service_calls_group": "4 or more calls",
+        "n": 22,
+        "churners": 15,
+        "rate": 0.6818,
+        "ci_low": 0.4732,
+        "ci_high": 0.8364
+      }
+    ],
+    "day_minutes_quartile_x_service_calls": [
+      {
+        "day_minutes_quartile": "Q1 lowest",
+        "service_calls_group": "0-3 calls",
+        "n": 611,
+        "churners": 31,
+        "rate": 0.0507,
+        "ci_low": 0.036,
+        "ci_high": 0.0711
+      },
+      {
+        "day_minutes_quartile": "Q1 lowest",
+        "service_calls_group": "4 or more calls",
+        "n": 57,
+        "churners": 53,
+        "rate": 0.9298,
+        "ci_low": 0.833,
+        "ci_high": 0.9724
+      },
+      {
+        "day_minutes_quartile": "Q2",
+        "service_calls_group": "0-3 calls",
+        "n": 606,
+        "churners": 39,
+        "rate": 0.0644,
+        "ci_low": 0.0474,
+        "ci_high": 0.0868
+      },
+      {
+        "day_minutes_quartile": "Q2",
+        "service_calls_group": "4 or more calls",
+        "n": 59,
+        "churners": 35,
+        "rate": 0.5932,
+        "ci_low": 0.4659,
+        "ci_high": 0.7091
+      },
+      {
+        "day_minutes_quartile": "Q3",
+        "service_calls_group": "0-3 calls",
+        "n": 623,
+        "churners": 29,
+        "rate": 0.0465,
+        "ci_low": 0.0326,
+        "ci_high": 0.0661
+      },
+      {
+        "day_minutes_quartile": "Q3",
+        "service_calls_group": "4 or more calls",
+        "n": 44,
+        "churners": 7,
+        "rate": 0.1591,
+        "ci_low": 0.0793,
+        "ci_high": 0.2937
+      },
+      {
+        "day_minutes_quartile": "Q4 highest",
+        "service_calls_group": "0-3 calls",
+        "n": 616,
+        "churners": 178,
+        "rate": 0.289,
+        "ci_low": 0.2546,
+        "ci_high": 0.326
+      },
+      {
+        "day_minutes_quartile": "Q4 highest",
+        "service_calls_group": "4 or more calls",
+        "n": 50,
+        "churners": 16,
+        "rate": 0.32,
+        "ci_low": 0.2076,
+        "ci_high": 0.4581
+      }
+    ],
+    "intl_plan_x_voice_mail": [
+      {
+        "International plan": "No",
+        "Voice mail plan": "No",
+        "n": 1738,
+        "churners": 234,
+        "rate": 0.1346,
+        "ci_low": 0.1194,
+        "ci_high": 0.1515
+      },
+      {
+        "International plan": "No",
+        "Voice mail plan": "Yes",
+        "n": 658,
+        "churners": 36,
+        "rate": 0.0547,
+        "ci_low": 0.0398,
+        "ci_high": 0.0748
+      },
+      {
+        "International plan": "Yes",
+        "Voice mail plan": "No",
+        "n": 195,
+        "churners": 89,
+        "rate": 0.4564,
+        "ci_low": 0.388,
+        "ci_high": 0.5265
+      },
+      {
+        "International plan": "Yes",
+        "Voice mail plan": "Yes",
+        "n": 75,
+        "churners": 29,
+        "rate": 0.3867,
+        "ci_low": 0.2846,
+        "ci_high": 0.4998
+      }
+    ]
+  },
+  "model_path": "/home/v/Zeravia/churn_assignment/model.joblib",
+  "sample_predictions_file": "/home/v/Zeravia/churn_assignment/sample_predictions.csv"
+}

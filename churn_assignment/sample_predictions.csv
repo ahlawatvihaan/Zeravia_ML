@@ -1,0 +1,9 @@
+State,Account length,Area code,International plan,Voice mail plan,Number vmail messages,Total day minutes,Total day calls,Total eve minutes,Total eve calls,Total night minutes,Total night calls,Total intl minutes,Total intl calls,Customer service calls,churn_probability,decision_at_cost_threshold,actual_churn
+HI,146,510,No,No,0,189.3,77,155.9,128,186.0,83,7.4,3,0,0.03666666666666667,0,0
+CO,71,415,No,No,0,277.5,104,131.8,121,126.9,101,8.2,2,1,0.32666666666666666,1,0
+VA,99,510,No,No,0,128.3,78,215.3,120,143.7,140,14.3,9,2,0.04666666666666667,0,0
+TN,68,415,No,No,0,222.8,99,175.8,85,202.0,111,11.0,3,3,0.02666666666666667,0,0
+SD,168,415,No,Yes,22,175.9,70,211.7,105,174.5,81,7.3,5,2,0.02,0,0
+MN,92,510,No,No,0,212.4,105,224.6,118,221.3,105,9.0,4,1,0.04,0,0
+KS,132,415,No,No,0,190.1,105,182.2,116,279.8,105,13.0,2,1,0.06,0,0
+MI,158,415,No,No,0,195.9,103,89.1,95,302.2,82,10.3,3,1,0.07666666666666666,0,0
